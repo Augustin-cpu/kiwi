@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prédications - Nom de l'Auteur</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-light">
+    <nav id="navbarMenu" class="navbar navbar-expand-sm navbar-light bg-white shadow-sm fixed-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+    <img src="https://placehold.co/600x400/png" 
+         alt="Avatar de l'Auteur" 
+         class="rounded-circle me-2" 
+         style="width: 40px; height: 40px; object-fit: cover;">
+    
+    <span class="fw-bold">Nom de l'Auteur</span>
+</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="a_propos.html">À Propos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="ecriture.html">Écrits</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="predication.html">Prédications</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        <div class="text-center mb-5">
+            <h1 class="display-4 fw-bold">Mes Prédications</h1>
+            <p class="lead text-muted">Messages de foi et d'inspiration.</p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-6 col-sm-4" id="predication-1">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="https://placehold.co/600x400" class="card-img-top" alt="Image pour la prédication 1">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">L'Espoir au Milieu de l'Adversité</h5>
+                        <p class="card-text text-muted small">Prêchée le 01 Novembre 2024</p>
+                        <p class="card-text">Un message puissant sur la résilience et la recherche de l'espoir face aux défis de la vie...</p>
+                        <a href="#" class="btn btn-success btn-sm me-2">Écouter (Audio) <i class="bi bi-file-earmark-music"></i></a>
+                        <a href="#" class="btn btn-outline-secondary btn-sm">Lire (Texte) <i class="bi bi-file-earmark-text"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-sm-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="https://placehold.co/600x400" class="card-img-top" alt="Image pour la prédication 2">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Les Chemins de la Paix Intérieure</h5>
+                        <p class="card-text text-muted small">Prêchée le 18 Octobre 2024</p>
+                        <p class="card-text">Découvrez comment cultiver la sérénité et la paix au quotidien, même dans le tumulte...</p>
+                        <a href="#" class="btn btn-success btn-sm me-2">Écouter (Audio) <i class="bi bi-file-earmark-music"></i></a>
+                        <a href="#" class="btn btn-outline-secondary btn-sm">Lire (Texte) <i class="bi bi-file-earmark-text"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-sm-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <div class="ratio ratio-16x9">
+                        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ?si=..." title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Comprendre le Sens de la Vie</h5>
+                        <p class="card-text text-muted small">Prêchée le 01 Septembre 2024</p>
+                        <p class="card-text">Une exploration philosophique et spirituelle des grandes questions existentielles...</p>
+                        <a href="#" class="btn btn-danger btn-sm">Regarder (Vidéo) <i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            </div>
+
+        <nav aria-label="Page navigation" class="mt-5 d-flex justify-content-center">
+            <ul class="pagination">
+                <li class="page-item disabled"><a class="page-link" href="#">Précédent</a></li>
+                <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                <li class="page-item"><a class="page-link" href="#">2</a></li>
+                <li class="page-item"><a class="page-link" href="#">3</a></li>
+                <li class="page-item"><a class="page-link" href="#">Suivant</a></li>
+            </ul>
+        </nav>
+    </main>
+
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <p>&copy; 2024 Nom de l'Auteur. Tous droits réservés.</p>
+            <div class="social-links mt-3">
+                <a href="#" class="text-white mx-2"><i class="bi bi-facebook fs-4"></i></a>
+                <a href="#" class="text-white mx-2"><i class="bi bi-twitter fs-4"></i></a>
+                <a href="#" class="text-white mx-2"><i class="bi bi-linkedin fs-4"></i></a>
+                <a href="#" class="text-white mx-2"><i class="bi bi-youtube fs-4"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/scripts.js"></script>
+</body>
+</html>

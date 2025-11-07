@@ -1,0 +1,196 @@
+/* ----------------------------------------------------------- */
+/* 1. TYPOGRAPHIE ET FONTES */
+/* ----------------------------------------------------------- */
+
+/* NOTE: Assurez-vous que les liens Google Fonts sont dans votre balise <head> */
+/* Pour la compatibilité sur tous les écrans, nous ajoutons les polices génériques de secours */
+
+body {
+    /* Utilisation de Lato (Sans-serif) pour le corps du texte */
+    font-family: 'Lato', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    color: #343a40; /* Gris foncé pour le texte principal */
+}
+
+h1, h2, h3, h4, h5, h6 {
+    /* Utilisation de Lora (Serif) pour les titres */
+    font-family: 'Lora', Georgia, serif;
+    color: #212529; /* Noir pour les titres */
+}
+
+/* ----------------------------------------------------------- */
+/* 2. AJUSTEMENT DU MENU FIXE (Fixed-Top) */
+/* ----------------------------------------------------------- */
+
+/* Si vous utilisez la classe Bootstrap 'fixed-top' sur votre <nav>, */
+/* vous devez ajouter un padding-top au body pour que le contenu ne passe PAS */
+/* sous le menu. */
+
+/* Ajustement pour la navbar fixe. 56px est la hauteur de la navbar par défaut sur mobile. */
+body {
+    padding-top: 56px; 
+}
+
+@media (min-width: 992px) { 
+    /* Sur les grands écrans, si la navbar est plus haute, ajustez ici. */
+    /* Par défaut, la hauteur de la navbar Bootstrap peut varier légèrement. */
+    .navbar-expand-lg {
+        height: 60px; /* Laisser cette hauteur si 60px est votre cible */
+    }
+    body {
+        padding-top: 60px; /* Doit correspondre à la hauteur de la navbar sur desktop */
+    }
+}
+
+/* ----------------------------------------------------------- */
+/* 3. COULEURS ET STYLES PERSONNALISÉS */
+/* ----------------------------------------------------------- */
+
+/* Couleurs personnalisées */
+.bg-primary {
+    background-color: #3f72af !important; /* Un bleu-gris harmonieux */
+}
+
+.btn-primary {
+    background-color: #3f72af;
+    border-color: #3f72af;
+}
+
+.btn-primary:hover {
+    background-color: #2d5a8e;
+    border-color: #2d5a8e;
+}
+
+.text-primary {
+    color: #3f72af !important;
+}
+
+/* Section Héro */
+.hero-section {
+    /* ... (Reste du style Hero inchangé) ... */
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../img/hero-bg.jpg'); 
+    background-size: cover;
+    background-position: center;
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    /* z-index: 1 n'est plus nécessaire si la navbar est fixed-top avec un z-index plus élevé */
+}
+
+/* Styles pour les images circulaires */
+.rounded-circle {
+    box-shadow: 0 0 0 5px rgba(255, 255, 255, 0.2);
+}
+
+/* Cartes des contenus */
+.card {
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+    border-radius: 0.75rem;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+}
+
+.card-img-top {
+    border-top-left-radius: 0.75rem;
+    border-top-right-radius: 0.75rem;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Liens sociaux */
+.social-links a {
+    color: #adb5bd;
+    transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+    color: #ffffff;
+}
+
+/* Assurez-vous d'avoir la classe fixed-top dans le HTML pour ce style */
+#navbarMenu {
+    /* Ajoute une transition douce pour le mouvement (transform) et l'opacité */
+    transition: transform 0.3s ease-out, opacity 0.3s ease-out;
+    /* Assure que le menu reste au-dessus des autres éléments */
+    z-index: 1030; 
+}
+
+/* Conteneur principal: C'est ICI que l'on active le défilement horizontal */
+#scrollingSection {
+    width: 100%;
+    /* ESSENTIEL : Permet le défilement sur l'axe X */
+    overflow-x: scroll; 
+    
+    /* OPTIMISATION MOBILE : Améliore l'expérience du défilement au doigt (friction et élan) */
+    -webkit-overflow-scrolling: touch; 
+    
+    /* OPTIONNEL : Masque la barre de défilement pour un design plus propre (pour certains navigateurs) */
+    scrollbar-width: none; /* Pour Firefox */
+}
+
+/* OPTIONNEL : Masquer la barre de défilement pour Chrome, Safari et Opera */
+#scrollingSection::-webkit-scrollbar {
+    display: none;
+}
+
+/* Wrapper: Assure que les cartes restent sur une seule ligne et débordent */
+#scrollingWrapper {
+    white-space: nowrap; 
+    display: flex; /* La classe Bootstrap d-flex fait cela */
+    
+    /* OPTIONNEL : Ajoute l'effet d'arrêt net sur chaque carte (snap) */
+    scroll-snap-type: x mandatory; 
+}
+
+/* Conteneur de chaque carte (pour l'effet snap) */
+.book-card-container {
+    flex-shrink: 0; 
+    /* OPTIONNEL : Aligne le début de chaque carte avec le point d'arrêt */
+    scroll-snap-align: start; 
+}
+
+.article-content {
+    /* Marge pour le contenu de l'article */
+    line-height: 1.7; 
+    text-align: justify;
+}
+
+.article-content img {
+    /* Image principale responsive */
+    max-height: 400px; 
+    object-fit: cover;
+}
+
+/* Style de l'avatar par défaut dans les commentaires (pour le JavaScript) */
+.card .rounded-circle {
+    /* Assurez-vous que l'image de l'avatar est bien un cercle */
+    border: 2px solid #ddd;
+}
+
+/* Limite la largeur de la colonne de texte pour une lisibilité maximale */
+.reading-container {
+    max-width: 800px; /* Largeur idéale pour le texte, environ 70-80 caractères par ligne */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Améliore l'espacement dans le corps du texte */
+.text-body-content p, .text-body-content ul, .text-body-content ol {
+    line-height: 1.8; /* Augmente l'interlignage pour le confort */
+    font-size: 1.15rem; /* Augmente légèrement la taille de la police */
+    margin-bottom: 1.5rem; /* Espace entre les paragraphes */
+}
+/* Assurer la cohérence pour les balises audio */
+audio {
+    /* Style par défaut du navigateur, mais assurez-vous qu'il prend toute la largeur */
+    display: block;
+}
+
+/* Pied de page */
+footer {
+    background-color: #212529 !important;
+}
